@@ -5,3 +5,4 @@ This repo contains my 90 day plan of learning advance python concepts to learn p
 ## Phase # 01: Advance Python ( 25 days )
 
 1. Classes/Data Classes and Type Hints
+2. Decorators
